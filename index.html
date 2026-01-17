@@ -4,23 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Preeti - Personal Website</title>
+
+    <!-- Bootstrap -->
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <!-- Font Awesome (icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
+
     <style>
-        /* Styling for profile image */
         .profile-img {
-            width: 150px;  /* Fixed width */
-            height: 150px; /* Fixed height */
-            object-fit: cover;  /* Ensures the image is cropped to fit the dimensions */
-            border-radius: 50%; /* Makes the image circular */
-            display: block; /* Centers the image when combined with margin auto */
-            margin: 0 auto; /* Centers the image horizontally */
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            display: block;
+            margin: 0 auto;
         }
 
-        /* Styling for header */
         header {
-            text-align: center; /* Centers all content */
-            padding: 20px 0; /* Adds space around header content */
+            text-align: center;
+            padding: 30px 0;
         }
 
         h1 {
@@ -30,64 +36,83 @@
             color: #333;
         }
 
-        /* Navigation bar */
+        .profile-links a {
+            margin: 0 10px;
+            color: #333;
+            font-size: 18px;
+            text-decoration: none;
+        }
+
+        .profile-links a:hover {
+            color: #007bff;
+        }
+
         .navbar {
             margin-top: 20px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Adds subtle shadow for depth */
-        }
-
-        .nav-item .nav-link {
-            color: #555; /* Light text color */
-            font-weight: 500;
-        }
-
-        .nav-item .nav-link:hover {
-            color: #007bff; /* Highlight link on hover */
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
         }
     </style>
 </head>
+
 <body>
-    <!-- Header Section -->
-    <header>
-        <div class="container">
-            <img src="profile.jpg" alt="Profile Picture" class="img-fluid profile-img">
-            <h1>Preeti</h1>
-            <!-- Optional additional text -->
-            <!--<p>Post Doctoral Fellow, Department of Genetics, Genomics and Informatics, The University of Tennessee Health Science Center (UTHSC)</p>-->
-            <p>Location: Memphis, US</p>
-           <p><a href="mailto:pnpreeti2@gmail.com">Email</a> | <a href="https://github.com/Pree16">GitHub</a></p>
-        </div>
-    </header>
 
-    <!-- Navigation Links -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-light">
-        <div class="container">
-            <ul class="navbar-nav mx-auto">
-                <li class="nav-item">
-                    <a href="index.html" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="Academics.html" class="nav-link">Academics</a>
-                </li>
-                <li class="nav-item">
-                    <a href="Research.html" class="nav-link">Research</a>
-                </li>
-            </ul>
-        </div>
-    </nav>
-</body>
-</html>
+<!-- Header Section -->
+<header>
+    <div class="container">
+        <img src="profile.jpg" alt="Profile Picture" class="profile-img">
+        <h1>Preeti</h1>
+        <p>Houston, Texas, USA</p>
 
-<section class="about-section">
+        <!-- 🔹 PROFILE LINKS (THIS IS WHERE THEY BELONG) -->
+        <div class="profile-links">
+            <a href="mailto:pnpreeti2@gmail.com" title="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+            <a href="https://github.com/Pree16" target="_blank" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="Preeti_CV.pdf" target="_blank" title="CV">
+                <i class="fas fa-file-pdf"></i>
+            </a>
+        </div>
+    </div>
+</header>
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+        <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+                <a href="index.html" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+                <a href="Academics.html" class="nav-link">Academics</a>
+            </li>
+            <li class="nav-item">
+                <a href="Research.html" class="nav-link">Research</a>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<!-- About Section -->
+<section class="about-section container mt-5">
     <h2>About Me</h2>
     <p>
-        Hi! I'm Preeti, a Postdoctoral Fellow at The University of Tennessee Health Science Center (UTHSC). 
-        I specialize in Machine Learning and Optimization Techniques to tackle challenges in healthcare and precision medicine.
-        I am passionate about turning complex data into actionable insights that improve lives.
-        Outside of work, I enjoy exploring nature and experimenting with new recipes.
+        Hi! I’m Preeti, a Postdoctoral Research Associate at Baylor College of Medicine.
+        I specialize in machine learning and optimization techniques to address challenges in healthcare and precision medicine.
+        I am passionate about translating complex data into actionable insights that improve lives.
+        Outside of work, I enjoy exploring nature and discovering new cuisines through cooking.
     </p>
 </section>
 
-<footer>
+<!-- Footer -->
+<footer class="text-center mt-5 mb-3">
     &copy; 2025 Preeti
 </footer>
+
+</body>
+</html>
